@@ -20,5 +20,3 @@ Hi! I'm a student at UoL under the academic direction of the LSE, pursuing a Bac
 <a href="https://www.tensorflow.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2d/Tensorflow_logo.svg" alt="tensorflow" height="42px"/></a>
 <a href="https://scikit-learn.org/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="sklearn" height="42px"/></a>
 <br>
-
-### 🛠️ My Projects are available in the repositories below!
